@@ -1,0 +1,29 @@
+node_modules/
+*.db
+.db-*
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment and local config
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage / temp artifacts
+coverage/
+tmp/
+temp/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/

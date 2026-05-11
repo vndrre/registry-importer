@@ -1,0 +1,23 @@
+{
+  "name": "registry-importer",
+  "version": "1.0.0",
+  "description": "CLI importer for Estonian business registry data",
+  "type": "commonjs",
+  "bin": {
+    "importer": "./importer.js"
+  },
+  "scripts": {
+    "start": "node importer.js",
+    "import": "node importer.js import",
+    "stats": "node importer.js stats"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "csv-parser": "^3.0.0",
+    "unzipper": "^0.12.3"
+  }
+}
+
